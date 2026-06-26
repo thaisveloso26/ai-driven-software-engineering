@@ -1,0 +1,15 @@
+{
+  "name": "ai-driven-software-engineering",
+  "version": "1.0.0",
+  "description": "Projeto para demonstrar AI-Driven Software Engineering com GitHub Copilot e GitHub Actions.",
+  "main": "src/app.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "Thais Veloso Somene",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
